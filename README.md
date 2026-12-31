@@ -13,4 +13,17 @@ Now, that establishes git on our local machine, however, we still need to get it
 2. then check the status of the git commits with git status to see if the files you want in github are ready
 3. git push origin master to push changes to github. You can also do git push -u origin master to make it always default to push to master. Then you just have to type git push
 
+## Adding a feature branch
 
+Feature branches are alternative git save paths that allow you to minipulate or make changes to the code without messing with the master branch on github. This is useful because you can add features that may break your app without actually pushing it to production.
+
+To test what branch you are in 
+- git branch
+
+To switch to another branch
+
+- git checkout
+
+To add a new branch
+
+- git checkout -b feature (give it a good title and or add ticket number or something)
