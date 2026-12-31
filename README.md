@@ -22,8 +22,18 @@ To test what branch you are in
 
 To switch to another branch
 
-- git checkout
+- git checkout "branch name"
 
 To add a new branch
 
 - git checkout -b feature (give it a good title and or add ticket number or something)
+
+To switch between braches,again, use the command above
+
+Then, git add to branch by 
+- git add .
+- git commit -m "text" -m "text"
+
+To push to branch
+git push origin "the branch name"
+
