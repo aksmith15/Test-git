@@ -39,3 +39,5 @@ To push to branch
 git push origin "the branch name"
 
 ## If I make a mistake and push when I dont want, or merge when I dont want
+
+SHIT
