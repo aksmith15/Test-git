@@ -5,6 +5,7 @@ In order to get a repository from your computer onto github, you have to do a fe
 1. first intialize git on your local machine with -git init
 2. check status of untracked changes using -git status
 3. add the new changes or folders using -git add . for all changes, or -git add "file name" for certain files.
+ - Note: You can also skip git add if it is a modified file, not a new file, by using the command git commit -am "test"
 4. commit the change using -git commit -m "text". The -m is the title of the change. you add another -m to add description as well.
 
 Now, that establishes git on our local machine, however, we still need to get it into our github account. To do this, we first create a github repo with the same name, or different, doesn't matter. Then we do the following.
@@ -37,3 +38,4 @@ Then, git add to branch by
 To push to branch
 git push origin "the branch name"
 
+## If I make a mistake and push when I dont want, or merge when I dont want
